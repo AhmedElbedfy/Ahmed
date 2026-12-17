@@ -1,5 +1,21 @@
 :root {
     --main: #8a2be2;
+    --main-soft: rgba(138, 43, 226, 0.08);
+    --text: #1d1b22;
+    --muted: #6b6676;
+    --bg: #ffffff;
+    --line: #e6e2ec;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --main: #b57bf0;
+        --main-soft: rgba(181, 123, 240, 0.12);
+        --text: #eeeaf4;
+        --muted: #a39dae;
+        --bg: #141218;
+        --line: #2c2834;
+    }
 }
 
 /* start global classes */
@@ -10,9 +26,15 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: "Aref Ruqaa Ink", serif;
     font-family: "Montserrat", sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    line-height: 1.6;
 }
 
 .container {
@@ -26,6 +48,21 @@ section {
 h1,
 h2 {
     color: var(--main);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    font-size: 1.35rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
 }
 
 a {
@@ -36,30 +73,106 @@ a {
     padding: 8px 12px;
     border: 1px solid var(--main);
     display: inline-block;
-    margin: 8px 0;
-    transition: background-color 0.3s;
+    margin: 8px 4px 8px 0;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 a:hover {
     color: var(--main);
-    background-color: #fff;
+    background-color: transparent;
     border: 1px solid var(--main);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--main);
+    outline-offset: 2px;
+}
+
+/* text links inside sentences keep the purple but drop the button */
+a.inline {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    color: var(--main);
+    background: none;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+a.inline:hover {
+    background: none;
+    border: 0;
+    text-decoration-thickness: 2px;
 }
 
 /* end global classes */
 
-/*  Start career, and edu  */
-.career table,
-.edu table {
-    border-spacing: 1rem;
+/*  Start intro  */
+.intro .kicker {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
-/*  End career, and edu  */
+
+.intro em {
+    font-style: normal;
+}
+/*  End intro  */
+
+/*  Start tables: career, certs and edu  */
+.career table,
+.certs table,
+.edu table {
+    border-spacing: 1rem 0.75rem;
+    margin-left: -1rem;
+}
+
+td {
+    vertical-align: top;
+}
+
+td:first-child {
+    color: var(--main);
+    font-weight: 600;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    padding-top: 2px;
+}
+
+td small {
+    display: block;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+/*  End tables  */
+
+/*  Start lists  */
+.work ul,
+.projects ul {
+    padding-left: 1.2rem;
+}
+
+.work li,
+.projects li {
+    margin: 0.5rem 0;
+}
+
+.work li::marker,
+.projects li::marker {
+    color: var(--main);
+}
+/*  End lists  */
 
 /*  Start Footer  */
 .footer {
     text-align: center;
     margin: 4rem 0 1rem;
     font-size: 0.75rem;
+    color: var(--muted);
 }
 /*  End Footer  */
 
@@ -72,6 +185,14 @@ a:hover {
     .container {
         width: 650px;
         margin: 0 auto;
+        padding-top: 2rem;
     }
 }
 /* End Media query */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
