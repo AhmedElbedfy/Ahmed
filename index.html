@@ -4,191 +4,211 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Only this site's own files, Google Fonts and GoatCounter may load. See README "Security". -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://ahmedelbedfy.goatcounter.com; script-src https://gc.zgo.at; connect-src https://ahmedelbedfy.goatcounter.com; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Ahmed Khaled | Network Security Engineer</title>
     <meta name="description"
         content="Ahmed Khaled, network security engineer in Cairo. FortiGate, IPsec and SSL VPN, network segmentation. ISC2 CC." />
-    <meta name="theme-color" content="#8a2be2" />
+    <meta name="theme-color" content="#f7faf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1716" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
 
-    <!-- google fonts "Montserrat" -->
+    <!-- Google Fonts: JetBrains Mono for headings, Inter for text -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
         rel="stylesheet">
-    <!-- normalize css -->
-    <link rel="stylesheet" href="css/normalize.css" />
-    <!-- main css -->
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 
 <body>
-    <main class="container">
+    <div class="wrap">
         <!-- start intro -->
-        <section class="intro">
-            <p class="kicker">Hi, I'm</p>
-            <h1>Ahmed Khaled</h1>
-            <p>
-                <em><strong>Network Security Engineer</strong> at Abdullah Al-Othaim Markets, Cairo.</em>
-                <br>
-                I keep a multi-branch retail network across Egypt and KSA secure and connected,
-                with FortiGate, IPsec and SSL VPN, and a lot of coffee ☕.
-            </p>
-            <p class="links">
-                <a href="https://ahmedelbedfy.github.io/me/" target="_blank" rel="noopener">Website</a>
-                <a href="https://www.linkedin.com/in/ahmedelbedfy/" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://github.com/AhmedElbedfy" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://x.com/ahmedelbedfy" target="_blank" rel="noopener">X</a>
-            </p>
-        </section>
+        <header class="hero">
+            <div>
+                <p class="hi">Hi, I'm</p>
+                <h1>Ahmed Khaled</h1>
+                <p class="role"><strong>Network Security Engineer</strong> at Abdullah Al-Othaim Markets, Cairo.</p>
+                <p class="lede">I keep a multi-branch retail network across Egypt and KSA secure and connected, with
+                    FortiGate, IPsec and SSL VPN, and a lot of coffee ☕.</p>
+                <div class="chip">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2 20 5v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="currentColor" opacity=".18" />
+                        <path d="M12 2 20 5v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5zm-3.5 10 2.5 2.5 4.5-5" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+                    </svg>
+                    ISC2 Certified in Cybersecurity (CC)
+                </div>
+                <nav class="links" aria-label="Profiles">
+                    <a href="https://ahmedelbedfy.github.io/me/" target="_blank" rel="noopener">Website</a>
+                    <a href="https://www.linkedin.com/in/ahmedelbedfy/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/AhmedElbedfy" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://x.com/ahmedelbedfy" target="_blank" rel="noopener">X</a>
+                </nav>
+            </div>
+            <svg class="map" viewBox="0 0 400 260" role="img"
+                aria-label="Drawing of the Cairo head office linked by tunnels to the Maadi office, the KSA office and the branches">
+                <path class="tn" d="M200 130 C150 90 110 70 78 62" />
+                <path class="tn" d="M200 130 C255 90 290 72 322 62" />
+                <path class="ln" d="M200 130 C200 170 200 185 200 205" />
+                <path class="ln" d="M200 205 H110 M200 205 H290 M110 205 v18 M155 205 v18 M245 205 v18 M290 205 v18" />
+                <circle class="nd" cx="78" cy="62" r="16" />
+                <text x="78" y="100" text-anchor="middle">Maadi</text>
+                <circle class="nd" cx="322" cy="62" r="16" />
+                <text x="322" y="100" text-anchor="middle">KSA</text>
+                <circle class="hq" cx="200" cy="130" r="30" />
+                <path class="sh" d="M200 112 212 117v9c0 8-5 14-12 17-7-3-12-9-12-17v-9z" />
+                <text x="200" y="40" text-anchor="middle">Cairo head office</text>
+                <path class="ln" d="M200 46 V96" stroke-dasharray="2 5" />
+                <rect class="br" x="98" y="223" width="24" height="16" rx="3" />
+                <rect class="br" x="143" y="223" width="24" height="16" rx="3" />
+                <rect class="br" x="233" y="223" width="24" height="16" rx="3" />
+                <rect class="br" x="278" y="223" width="24" height="16" rx="3" />
+                <text x="200" y="256" text-anchor="middle">Branches</text>
+            </svg>
+        </header>
         <!-- end intro -->
-        <hr>
-        <!-- start career -->
-        <section class="career">
-            <h2>Career</h2>
-            <table>
-                <tr>
-                    <td>Oct 2024 now</td>
-                    <td>
-                        Network Security Engineer, <em>Abdullah Al-Othaim Markets</em>
-                        <small>FortiGate policy, VPNs, IPS, segmentation, monitoring and incident response</small>
-                    </td>
-                </tr>
-                <tr>
-                    <td>Aug 2024 Apr 2025</td>
-                    <td>
-                        Freelance Web Developer, <em>remote</em>
-                        <small>Sites and landing pages with HTML, CSS, JavaScript and React</small>
-                    </td>
-                </tr>
-                <tr>
-                    <td>Sep 2024 Nov 2024</td>
-                    <td>
-                        Technical Writer, <em>Abdullah Al-Othaim Markets</em>
-                        <small>Ticketing schemes, user guides and internal IT docs</small>
-                    </td>
-                </tr>
-                <tr>
-                    <td>Jun 2023 Oct 2024</td>
-                    <td>
-                        IT Specialist, <em>Abdullah Al-Othaim Markets</em>
-                        <small>Supported 9 branches and cut weekly open IT issues by 60%</small>
-                    </td>
-                </tr>
-            </table>
-        </section>
-        <!-- end career -->
-        <hr>
-        <!-- start work -->
-        <section class="work">
-            <h2>Network Work</h2>
-            <ul>
-                <li>Moved the new Maadi office onto the network, with IPsec tunnels to the Cairo head office and KSA</li>
-                <li>Locked branch point-of-sale machines down to the Microsoft 365 services they need</li>
-                <li>Moved branch and head office Wi-Fi from WPA2 to WPA3</li>
-                <li>Planned the replacement of end-of-support FortiGate 30E units</li>
-            </ul>
-        </section>
-        <!-- end work -->
-        <hr>
-        <!-- start certs -->
-        <section class="certs">
-            <h2>Certifications</h2>
-            <table>
-                <tr>
-                    <td>2025</td>
-                    <td>ISC2 Certified in Cybersecurity <em>(CC)</em></td>
-                </tr>
-                <tr>
-                    <td>2025</td>
-                    <td>Google IT Support Professional Certificate</td>
-                </tr>
-                <tr>
-                    <td>2024</td>
-                    <td>Fortinet Certified Associate in Cybersecurity <em>(valid to Dec 2026)</em></td>
-                </tr>
-                <tr>
-                    <td>2024</td>
-                    <td>FortiGate 7.4 Operator</td>
-                </tr>
-                <tr>
-                    <td>2021</td>
-                    <td>Udacity Front End Web Development Advanced Nanodegree</td>
-                </tr>
-                <tr>
-                    <td>Now</td>
-                    <td>Studying for Cisco CCNA 200-301</td>
-                </tr>
-            </table>
-        </section>
-        <!-- end certs -->
-        <hr>
-        <!-- start edu -->
-        <section class="edu">
-            <h2>Education</h2>
-            <table>
-                <tr>
-                    <td>2016 2020</td>
-                    <td>Bachelor's degree in Economics, <em>Helwan University</em></td>
-                </tr>
-            </table>
-        </section>
-        <!-- end edu -->
-        <hr>
-        <!-- start projects -->
-        <section class="projects">
-            <h2>Projects</h2>
-            <ul>
-                <li>
-                    <a class="inline" href="https://ahmedelbedfy.github.io/frontend-portfolio/" target="_blank"
-                        rel="noopener">Frontend Portfolio</a>
-                    the web projects I built while learning, from Udacity, Route and Frontend Mentor
-                </li>
-                <li>
-                    <a class="inline"
-                        href="https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/"
-                        target="_blank" rel="noopener">3Ts and Activities</a>
-                    an Arabic guide for university students
-                </li>
-                <li>
-                    <a class="inline" href="https://ahmedelbedfy.github.io/it.sharks/" target="_blank"
-                        rel="noopener">IT Sharks</a>
-                    a community site for IT learners
-                </li>
-            </ul>
-        </section>
-        <!-- end projects -->
-        <hr>
 
-        <!-- start more -->
-        <section class="more">
-            <h2>More About Ahmed Khaled</h2>
-            <p>
-                Ahmed studied economics, then followed his love of tech into IT. He started in technical support,
-                moved into network security, and now looks after firewalls, VPNs and Wi-Fi for a retail chain with
-                branches in two countries. He still builds small web apps and tools to make that work easier, and he
-                keeps learning, one course and one certificate at a time.
-            </p>
-        </section>
-        <!-- end more -->
-        <hr>
-        <!-- start next -->
-        <section class="next">
-            <h2>Next</h2>
-            <p>
-                Getting CCNA done, and writing about what I learn on my
-                <a class="inline" href="https://ahmedelbedfy.github.io/me/pages/blog.html" target="_blank"
-                    rel="noopener">blog</a>.
-            </p>
-        </section>
-        <!-- end next -->
+        <!-- start key figures -->
+        <div class="figs">
+            <div><b>2 countries</b><span>Egypt and KSA, one retail network</span></div>
+            <div><b>9 branches</b><span>supported as IT Specialist</span></div>
+            <div><b>60%</b><span>fewer weekly open IT issues</span></div>
+        </div>
+        <!-- end key figures -->
+
+        <main class="body">
+            <!-- start career -->
+            <section>
+                <h2>Career</h2>
+                <ol class="tl">
+                    <li><span class="when">Oct 2024 – now</span>Network Security Engineer, <em>Abdullah Al-Othaim
+                            Markets</em><small>FortiGate policy, VPNs, IPS, segmentation, monitoring and incident
+                            response</small></li>
+                    <li><span class="when">Aug 2024 – Apr 2025</span>Freelance Web Developer,
+                        <em>remote</em><small>Sites and landing pages with HTML, CSS, JavaScript and React</small></li>
+                    <li><span class="when">Sep 2024 – Nov 2024</span>Technical Writer, <em>Abdullah Al-Othaim
+                            Markets</em><small>Ticketing schemes, user guides and internal IT docs</small></li>
+                    <li><span class="when">Jun 2023 – Oct 2024</span>IT Specialist, <em>Abdullah Al-Othaim
+                            Markets</em><small>Supported 9 branches and cut weekly open IT issues by 60%</small></li>
+                </ol>
+            </section>
+            <!-- end career -->
+
+            <!-- start certs and edu -->
+            <section>
+                <h2>Certifications</h2>
+                <ul class="certs">
+                    <li><span class="yr">2025</span><span>ISC2 Certified in Cybersecurity <em>(CC)</em></span></li>
+                    <li><span class="yr">2025</span><span>Google IT Support Professional Certificate</span></li>
+                    <li><span class="yr">2024</span><span>Fortinet Certified Associate in Cybersecurity <em>(valid to
+                                Dec 2026)</em></span></li>
+                    <li><span class="yr">2024</span><span>FortiGate 7.4 Operator</span></li>
+                    <li><span class="yr">2021</span><span>Udacity Front End Web Development Advanced Nanodegree</span>
+                    </li>
+                    <li><span class="yr">Now</span><span>Studying for Cisco CCNA 200-301</span></li>
+                </ul>
+                <h2 class="gap">Education</h2>
+                <ol class="tl">
+                    <li><span class="when">2016 – 2020</span>Bachelor's degree in Economics, <em>Helwan
+                            University</em></li>
+                </ol>
+            </section>
+            <!-- end certs and edu -->
+
+            <!-- start work -->
+            <section class="wide">
+                <h2>Network Work</h2>
+                <ul class="work">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 20V9l6-4 6 4v11M15 12h6v8M7 13h4M7 17h4" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Moved the new Maadi office onto the network, with IPsec tunnels to the Cairo head office and KSA
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="11" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <path d="M9 20h6M12 15v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        Locked branch point-of-sale machines down to the Microsoft 365 services they need
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <circle cx="12" cy="20" r="1.5" fill="currentColor" />
+                        </svg>
+                        Moved branch and head office Wi-Fi from WPA2 to WPA3
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="6" width="18" height="8" rx="2" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <path d="M7 10h.01M11 10h.01M8 18l-2 2m10-2 2 2" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                        Planned the replacement of end-of-support FortiGate 30E units
+                    </li>
+                </ul>
+            </section>
+            <!-- end work -->
+
+            <!-- start projects -->
+            <section class="wide">
+                <h2>Projects</h2>
+                <div class="proj">
+                    <a href="https://ahmedelbedfy.github.io/frontend-portfolio/" target="_blank" rel="noopener">
+                        <b>Frontend Portfolio</b>
+                        <span>the web projects I built while learning, from Udacity, Route and Frontend Mentor</span>
+                    </a>
+                    <a href="https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/"
+                        target="_blank" rel="noopener">
+                        <b>3Ts and Activities</b>
+                        <span>an Arabic guide for university students</span>
+                    </a>
+                    <a href="https://ahmedelbedfy.github.io/it.sharks/" target="_blank" rel="noopener">
+                        <b>IT Sharks</b>
+                        <span>a community site for IT learners</span>
+                    </a>
+                </div>
+            </section>
+            <!-- end projects -->
+
+            <!-- start more -->
+            <section>
+                <h2>More About Ahmed Khaled</h2>
+                <p>
+                    Ahmed studied economics, then followed his love of tech into IT. He started in technical support,
+                    moved into network security, and now looks after firewalls, VPNs and Wi-Fi for a retail chain with
+                    branches in two countries. He still builds small web apps and tools to make that work easier, and
+                    he keeps learning, one course and one certificate at a time.
+                </p>
+            </section>
+            <!-- end more -->
+
+            <!-- start next -->
+            <section>
+                <h2>Next</h2>
+                <p>
+                    Getting CCNA done, and writing about what I learn on my
+                    <a class="inline" href="https://ahmedelbedfy.github.io/me/pages/blog.html" target="_blank"
+                        rel="noopener">blog</a>.
+                </p>
+            </section>
+            <!-- end next -->
+        </main>
 
         <!-- start footer -->
         <footer class="footer">
             Made With ❤️ and HTML, In Egypt 😊
         </footer>
         <!-- end footer -->
-    </main>
+    </div>
   <!-- Visitor stats: GoatCounter. No cookies, nothing stored in the browser. See README "Visitor stats". -->
   <script data-goatcounter="https://ahmedelbedfy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

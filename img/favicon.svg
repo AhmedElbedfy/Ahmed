@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#8a2be2"/>
-  <path d="M32 12 L48 18 V31 C48 41 41 49 32 52 C23 49 16 41 16 31 V18 Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
-  <text x="32" y="39" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="16" fill="#fff">AK</text>
+  <rect width="64" height="64" rx="14" fill="#0b1716"/>
+  <path d="M32 9 L50 15 V30 C50 41 42 50 32 54 C22 50 14 41 14 30 V15 Z" fill="none" stroke="#37d6a6" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M23 25 L30 31 L23 37" fill="none" stroke="#e3f1ec" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 39 H42" stroke="#37d6a6" stroke-width="3.5" stroke-linecap="round"/>
 </svg>
