@@ -60,7 +60,12 @@ a {
     color: inherit;
 }
 
-a:focus-visible {
+[hidden] {
+    display: none !important;
+}
+
+a:focus-visible,
+button:focus-visible {
     outline: 2px solid var(--acc);
     outline-offset: 3px;
 }
@@ -146,8 +151,14 @@ h1::after {
     gap: 8px;
 }
 
-.links a {
+.links a,
+.links button,
+.btn {
     display: inline-flex;
+    font-family: inherit;
+    color: inherit;
+    background: none;
+    cursor: pointer;
     align-items: center;
     min-height: 44px;
     padding: 0 16px;
@@ -160,7 +171,9 @@ h1::after {
 }
 
 .links a:first-child,
-.links a:hover {
+.links a:hover,
+.links button:hover,
+.btn {
     background: var(--acc);
     border-color: var(--acc);
     color: var(--onacc);
@@ -386,12 +399,58 @@ em {
     border: 1px solid var(--line);
 }
 
+.work li {
+    display: flex;
+    flex-direction: column;
+}
+
+.work p {
+    margin: 0 0 8px;
+}
+
+.work .case {
+    margin-top: auto;
+    color: var(--acc);
+    font-weight: 600;
+    font-size: 14px;
+    text-underline-offset: 3px;
+}
+
+.work .case::after {
+    content: " \2197";
+}
+
 .work svg {
     display: block;
     width: 26px;
     height: 26px;
     margin-bottom: 8px;
     color: var(--acc);
+}
+
+/* skills */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 28px;
+    margin: 0;
+}
+
+.skills div {
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+}
+
+.skills dt {
+    font: 700 14px var(--mono);
+    color: var(--acc);
+    margin-bottom: 4px;
+}
+
+.skills dd {
+    margin: 0;
+    color: var(--soft);
+    font-size: 15px;
 }
 
 /* projects */
@@ -438,6 +497,26 @@ a.inline {
     text-underline-offset: 3px;
 }
 
+/* contact */
+.contact {
+    margin: clamp(28px, 4vw, 48px) clamp(18px, 5vw, 56px) 0;
+    padding: clamp(20px, 3vw, 32px);
+    border-radius: 12px;
+    background: var(--chipbg);
+}
+
+.contact p {
+    margin: 0 0 14px;
+}
+
+.btn {
+    text-decoration: none;
+}
+
+.print-only {
+    display: none;
+}
+
 /* footer */
 .footer {
     padding: 32px 16px 36px;
@@ -447,6 +526,7 @@ a.inline {
 }
 
 @media (max-width: 760px) {
+    .skills,
     .hero,
     .body,
     .proj,
@@ -468,3 +548,142 @@ a.inline {
         scroll-behavior: auto !important;
     }
 }
+
+/* Print and "Save as PDF": one page, black on white, no buttons or drawing */
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm 14mm;
+    }
+
+    :root {
+        --bg: #fff;
+        --band: #fff;
+        --card: #fff;
+        --ink: #000;
+        --soft: #222;
+        --muted: #444;
+        --acc: #05584a;
+        --onacc: #fff;
+        --line: #ccc;
+        --chipbg: #fff;
+        --chipink: #05584a;
+    }
+
+    body {
+        font-size: 10pt;
+        line-height: 1.35;
+    }
+
+    .map,
+    .links,
+    .contact,
+    .footer,
+    .work svg,
+    .work .case,
+    .proj b::after,
+    h1::after {
+        display: none !important;
+    }
+
+    .print-only {
+        display: block;
+        margin: 4px 0 0;
+        font-size: 9pt;
+        color: var(--soft);
+    }
+
+    .hero {
+        display: block;
+        padding: 0 0 8px;
+    }
+
+    .hi::before,
+    .hi {
+        display: none;
+    }
+
+    h1 {
+        font-size: 24pt;
+        margin: 0 0 4px;
+    }
+
+    .role {
+        font-size: 11pt;
+        margin: 0 0 2px;
+    }
+
+    .lede {
+        margin: 0 0 6px;
+        max-width: none;
+    }
+
+    .chip {
+        padding: 0;
+        margin: 0;
+        font-size: 10pt;
+    }
+
+    .figs {
+        display: none;
+    }
+
+    .body {
+        padding: 6px 0 0;
+        gap: 10px 24px;
+    }
+
+    h2 {
+        font-size: 12pt;
+        margin: 0 0 6px;
+    }
+
+    h2.gap {
+        margin-top: 10px;
+    }
+
+    .tl li {
+        padding-bottom: 6px;
+    }
+
+    .tl small,
+    .skills dd,
+    .proj span {
+        font-size: 9pt;
+    }
+
+    .certs li {
+        padding: 3px 0;
+    }
+
+    .work,
+    .skills,
+    .proj {
+        gap: 4px 18px;
+    }
+
+    .work li,
+    .proj a {
+        padding: 0;
+        border: 0;
+        display: list-item;
+        list-style: disc inside;
+    }
+
+    .work p {
+        display: inline;
+    }
+
+    .skills div {
+        padding-top: 4px;
+    }
+
+    p {
+        margin: 0 0 6px;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+}
+
