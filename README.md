@@ -15,6 +15,15 @@ A one-page résumé site: who I am, where I work, my certifications and the proj
 | Education | Economics, Helwan University |
 | Projects | Frontend Portfolio, 3Ts and Activities, IT Sharks |
 
+## Visitor stats
+
+Visits are counted with **GoatCounter**, in the same dashboard as my other sites (<https://ahmedelbedfy.goatcounter.com>). One script tag sits at the end of `index.html`.
+
+- **Privacy:** no cookies and no unique IDs are stored in the visitor's browser.
+- **Bots:** GoatCounter ignores bots that say they are bots. A bot disguised as a normal browser can still be counted.
+- **Outbound calls:** `https://gc.zgo.at/count.js` (script) and `https://ahmedelbedfy.goatcounter.com/count` (count). If a Content-Security-Policy is added, allow `script-src https://gc.zgo.at` and `connect-src`/`img-src https://ahmedelbedfy.goatcounter.com`.
+- **Remove:** delete the script tag from `index.html`.
+
 ## Built with
 
 - Plain HTML and CSS, no build step
