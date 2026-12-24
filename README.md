@@ -39,18 +39,44 @@ The page sets a Content-Security-Policy in a `<meta>` tag at the top of `index.h
 
 | Type | Allowed from |
 | --- | --- |
-| Styles | this site, `https://fonts.googleapis.com` |
-| Fonts | `https://fonts.gstatic.com` |
+| Styles | this site |
+| Fonts | this site (`fonts/`) |
+| Web app manifest | this site |
 | Images | this site, `https://ahmedelbedfy.goatcounter.com` |
 | Scripts | this site (`js/print.js`), `https://gc.zgo.at` (GoatCounter) |
 | Connections | `https://ahmedelbedfy.goatcounter.com` |
 
-Everything else is blocked, including inline scripts and inline `style=""` attributes, forms and `<base>` changes. If you add a new script, font or image host, add it to the policy too.
+Everything else is blocked, including inline scripts and inline `style=""` attributes, forms and `<base>` changes. The JSON-LD block in `<head>` is data, not a script, so the policy doesn't block it. `404.html` has its own, stricter policy. If you add a new script, font or image host, add it to the policy too.
+
+### What GitHub Pages can't do
+
+GitHub Pages doesn't let a site set its own HTTP headers, so these stay out of reach while the site lives there:
+
+- **Real security headers:** HSTS settings, `X-Frame-Options` or CSP `frame-ancestors` (anti-clickjacking), `Permissions-Policy`, `Cross-Origin-*` headers. A `<meta>` CSP covers loading rules but can't set these.
+- **Caching:** Pages sends a 10-minute cache on every file, so repeat visits re-check fonts and images.
+- **`robots.txt`:** it has to sit at the root, `https://ahmedelbedfy.github.io/robots.txt`, which would come from a separate `AhmedElbedfy.github.io` repository. Without it, search engines crawl everything, which is fine for this page.
+
+Moving the site behind Cloudflare (or to Cloudflare Pages or Netlify) would allow all three.
+
+## SEO and sharing
+
+- Title, description, canonical link, `robots` meta and author.
+- Open Graph and Twitter tags with `img/share-card.png` (1200 × 630).
+- JSON-LD `ProfilePage` and `Person` (job, employer, city, school, languages, skills, ISC2 CC and other current credentials, profile links). Expired credentials are left out of it.
+- `sitemap.xml`. Submit `https://ahmedelbedfy.github.io/Ahmed/sitemap.xml` in Google Search Console, since there's no root `robots.txt` to point to it.
+- `404.html` for any missing address under `/Ahmed/`, marked `noindex`.
+- Home-screen icons: `img/apple-touch-icon.png`, `img/icon-192.png`, `img/icon-512.png`, `img/icon-maskable-512.png`, listed in `site.webmanifest`.
+
+## Accessibility
+
+- "Skip to content" link, landmarks (`header`, `main`, `footer`, labelled sections), one `h1`.
+- Decorative text (`$ whoami`, `~/`, the cursor, arrows) is hidden from screen readers.
+- Checked with axe-core in light and dark: no issues.
 
 ## Built with
 
 - Plain HTML and CSS, no build step; one tiny script for the "Save as PDF" button
-- "Terminal" look: teal and mint, [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) for headings and [Inter](https://fonts.google.com/specimen/Inter) for text, from Google Fonts
+- "Terminal" look: teal and mint, [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) for headings and [Inter](https://fonts.google.com/specimen/Inter) for text, served from `fonts/` (latin subset, SIL Open Font License, see `fonts/OFL-*.txt`)
 - Light and dark mode that follows the visitor's system setting
 - The cursor blink and the moving tunnels on the network drawing stop when the visitor's system asks for reduced motion
 
@@ -59,12 +85,21 @@ Everything else is blocked, including inline scripts and inline `style=""` attri
 ```
 .
 ├── index.html
+├── 404.html
+├── site.webmanifest
+├── sitemap.xml
 ├── css/
 │   └── style.css
+├── fonts/
+│   ├── inter-latin.woff2
+│   ├── jetbrains-mono-latin.woff2
+│   └── OFL-*.txt
 ├── js/
 │   └── print.js
 └── img/
     ├── favicon.svg
+    ├── apple-touch-icon.png
+    ├── icon-192.png, icon-512.png, icon-maskable-512.png
     └── share-card.png
 ```
 
@@ -76,7 +111,7 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server 8000
 ```
 
-Then go to http://localhost:8000.
+Then go to http://localhost:8000. (The 404 page uses `/Ahmed/` paths, so it only styles correctly when served under `/Ahmed/`, as on GitHub Pages.)
 
 ## More
 

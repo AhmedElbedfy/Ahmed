@@ -4,20 +4,29 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Only this site's own files, Google Fonts and GoatCounter may load. See README "Security". -->
+    <!-- Only this site's own files and GoatCounter may load. See README "Security". -->
     <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://ahmedelbedfy.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://ahmedelbedfy.goatcounter.com; base-uri 'none'; form-action 'none'" />
+        content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' https://ahmedelbedfy.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://ahmedelbedfy.goatcounter.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Ahmed Khaled | Network Security Engineer</title>
     <meta name="description"
         content="Ahmed Khaled, network security engineer in Cairo. FortiGate, IPsec and SSL VPN, network segmentation. ISC2 CC." />
+    <meta name="author" content="Ahmed Khaled" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#f7faf9" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0b1716" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="canonical" href="https://ahmedelbedfy.github.io/Ahmed/" />
 
     <!-- Share preview for LinkedIn, WhatsApp, X and others -->
     <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Ahmed Khaled" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="profile:first_name" content="Ahmed" />
+    <meta property="profile:last_name" content="Khaled" />
     <meta property="og:url" content="https://ahmedelbedfy.github.io/Ahmed/" />
     <meta property="og:title" content="Ahmed Khaled | Network Security Engineer" />
     <meta property="og:description"
@@ -27,16 +36,63 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Ahmed Khaled, Network Security Engineer, ISC2 Certified in Cybersecurity" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ahmedelbedfy" />
+    <meta name="twitter:title" content="Ahmed Khaled | Network Security Engineer" />
+    <meta name="twitter:description"
+        content="Network security engineer in Cairo. FortiGate, IPsec and SSL VPN, network segmentation. ISC2 CC." />
+    <meta name="twitter:image" content="https://ahmedelbedfy.github.io/Ahmed/img/share-card.png" />
+    <meta name="twitter:image:alt" content="Ahmed Khaled, Network Security Engineer, ISC2 Certified in Cybersecurity" />
 
-    <!-- Google Fonts: JetBrains Mono for headings, Inter for text -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=4">
+    <!-- Fonts are served from this site (fonts/), so no third party sees visitors -->
+    <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=5">
+
+    <!-- Structured data for search engines (not run by the browser) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfilePage",
+                "@id": "https://ahmedelbedfy.github.io/Ahmed/#page",
+                "url": "https://ahmedelbedfy.github.io/Ahmed/",
+                "name": "Ahmed Khaled | Network Security Engineer",
+                "inLanguage": "en",
+                "dateModified": "2026-12-24",
+                "mainEntity": { "@id": "https://ahmedelbedfy.github.io/Ahmed/#person" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://ahmedelbedfy.github.io/Ahmed/#person",
+                "name": "Ahmed Khaled",
+                "jobTitle": "Network Security Engineer",
+                "worksFor": { "@type": "Organization", "name": "Abdullah Al-Othaim Markets" },
+                "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+                "alumniOf": { "@type": "CollegeOrUniversity", "name": "Helwan University" },
+                "knowsLanguage": ["ar", "en"],
+                "knowsAbout": ["Network security", "FortiGate", "IPsec VPN", "SSL VPN", "SD-WAN", "Network segmentation", "WPA3 Enterprise", "Wireshark"],
+                "hasCredential": [
+                    { "@type": "EducationalOccupationalCredential", "name": "Certified in Cybersecurity (CC)", "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": "ISC2" } },
+                    { "@type": "EducationalOccupationalCredential", "name": "Google IT Support Professional Certificate", "credentialCategory": "certificate", "recognizedBy": { "@type": "Organization", "name": "Google" } },
+                    { "@type": "EducationalOccupationalCredential", "name": "FortiGate 7.4 Operator", "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": "Fortinet" } }
+                ],
+                "url": "https://ahmedelbedfy.github.io/Ahmed/",
+                "image": "https://ahmedelbedfy.github.io/Ahmed/img/share-card.png",
+                "sameAs": [
+                    "https://ahmedelbedfy.github.io/me/",
+                    "https://www.linkedin.com/in/ahmedelbedfy/",
+                    "https://github.com/AhmedElbedfy",
+                    "https://x.com/ahmedelbedfy"
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 
 <body>
+    <a class="skip" href="#main">Skip to content</a>
     <div class="wrap">
         <!-- start intro -->
         <header class="hero">
@@ -87,14 +143,14 @@
         <!-- end intro -->
 
         <!-- start key figures -->
-        <div class="figs">
+        <section class="figs" aria-label="Key figures">
             <div><b>2 countries</b><span>Egypt and KSA, one retail network</span></div>
             <div><b>9 branches</b><span>supported as IT Specialist</span></div>
             <div><b>60%</b><span>fewer weekly open IT issues</span></div>
-        </div>
+        </section>
         <!-- end key figures -->
 
-        <main class="body">
+        <main class="body" id="main">
             <!-- start career -->
             <section>
                 <h2>Career</h2>
@@ -209,7 +265,7 @@
             <!-- end projects -->
 
             <!-- start more -->
-            <section>
+            <section class="more">
                 <h2>About me</h2>
                 <p>
                     I studied economics, then followed my love of tech into IT. I started in technical support,
@@ -221,7 +277,7 @@
             <!-- end more -->
 
             <!-- start next -->
-            <section>
+            <section class="next">
                 <h2>Next</h2>
                 <p>
                     Getting CCNA done, and writing about what I learn on my
