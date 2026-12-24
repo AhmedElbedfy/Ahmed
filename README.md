@@ -44,9 +44,13 @@ The page sets a Content-Security-Policy in a `<meta>` tag at the top of `index.h
 | Web app manifest | this site |
 | Images | this site, `https://ahmedelbedfy.goatcounter.com` |
 | Scripts | this site (`js/print.js`), `https://gc.zgo.at` (GoatCounter) |
-| Connections | `https://ahmedelbedfy.goatcounter.com` |
+| Connections | this site (so tools can read `llms.txt`), `https://ahmedelbedfy.goatcounter.com` |
 
 Everything else is blocked, including inline scripts and inline `style=""` attributes, forms and `<base>` changes. The JSON-LD block in `<head>` is data, not a script, so the policy doesn't block it. `404.html` has its own, stricter policy. If you add a new script, font or image host, add it to the policy too.
+
+### AI agent checks
+
+Lighthouse's agentic browsing checks read `llms.txt` and `/.well-known/ard.json` from inside the page, so the policy allows connections to this site (`connect-src 'self'`). Outside hosts stay blocked. `llms.txt` in this repo is a short Markdown guide to the page for AI tools, at `/Ahmed/llms.txt`. Lighthouse looks for it at the root of `ahmedelbedfy.github.io` instead, which isn't this repo, so both checks show as not applicable rather than passed.
 
 ### What GitHub Pages can't do
 

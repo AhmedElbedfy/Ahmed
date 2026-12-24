@@ -1,0 +1,28 @@
+# Ahmed Khaled, Network Security Engineer
+
+> One-page résumé of Ahmed Khaled, a Network Security Engineer in Cairo, Egypt. It lists his career, certifications, skills, network projects and how to contact him.
+
+Ahmed secures a multi-branch retail network across Egypt and Saudi Arabia with FortiGate firewalls, IPsec and SSL VPN, SD-WAN, segmentation and WPA3 Enterprise Wi-Fi. He holds ISC2 Certified in Cybersecurity (CC) and is studying for the Cisco CCNA 200-301. The page is plain HTML with no login and no forms; contact is through LinkedIn.
+
+## Résumé
+
+- [Résumé page](https://ahmedelbedfy.github.io/Ahmed/): career, certifications, education, skills, network work, projects and contact
+
+## Case studies (on his main site)
+
+- [Moving branch VPN failover into the firewall](https://ahmedelbedfy.github.io/me/pages/case-vpn-failover.html)
+- [Upgrading the hub firewall cluster safely](https://ahmedelbedfy.github.io/me/pages/case-ha-upgrade.html)
+- [Moving staff Wi-Fi to WPA3 Enterprise](https://ahmedelbedfy.github.io/me/pages/case-wpa3-migration.html)
+- [Keeping guests and branch devices off the internal network](https://ahmedelbedfy.github.io/me/pages/case-branch-wifi-segmentation.html)
+
+## Elsewhere
+
+- [Main personal site](https://ahmedelbedfy.github.io/me/): full story, blog and CV
+- [LinkedIn](https://www.linkedin.com/in/ahmedelbedfy/): the way to contact him
+- [GitHub](https://github.com/AhmedElbedfy)
+
+## Optional
+
+- [Frontend Portfolio](https://ahmedelbedfy.github.io/frontend-portfolio/): web projects built while learning
+- [3Ts and Activities](https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/): an Arabic guide for university students
+- [IT Sharks](https://ahmedelbedfy.github.io/it.sharks/): a community site for IT learners
