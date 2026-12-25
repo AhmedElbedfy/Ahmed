@@ -33,6 +33,15 @@ Visits are counted with **GoatCounter**, in the same dashboard as my other sites
 - **Outbound calls:** `https://gc.zgo.at/count.js` (script) and `https://ahmedelbedfy.goatcounter.com/count` (count). Both are allowed in the page's Content-Security-Policy (see Security).
 - **Remove:** delete the script tag from `index.html`.
 
+### Athar
+
+Visits are also counted by **Athar**, my own cookie-less analytics app (<https://athar.ahmed-khaled-hussain.workers.dev>, sign in to see it). The account script tag sits right after the GoatCounter tag at the end of `index.html`. It uses the account key in `data-account`, and Athar files every page on `ahmedelbedfy.github.io` under the same Athar site, split by path.
+
+- **Privacy:** no cookies, no unique IDs and no fingerprinting. The script only reads one local setting, `athar-ignore`, which stops counting in your own browser.
+- **Outbound calls:** `https://athar.ahmed-khaled-hussain.workers.dev/a.js` (script) and `https://athar.ahmed-khaled-hussain.workers.dev/count` (count). With a Content-Security-Policy, allow `script-src` and `connect-src https://athar.ahmed-khaled-hussain.workers.dev`.
+- **Visits from localhost** are not counted.
+- **Remove:** delete the Athar script tag.
+
 ## Security
 
 The page sets a Content-Security-Policy in a `<meta>` tag at the top of `index.html`. Only these may load:
@@ -43,8 +52,8 @@ The page sets a Content-Security-Policy in a `<meta>` tag at the top of `index.h
 | Fonts | this site (`fonts/`) |
 | Web app manifest | this site |
 | Images | this site, `https://ahmedelbedfy.goatcounter.com` |
-| Scripts | this site (`js/print.js`), `https://gc.zgo.at` (GoatCounter) |
-| Connections | this site (so tools can read `llms.txt`), `https://ahmedelbedfy.goatcounter.com` |
+| Scripts | this site (`js/print.js`), `https://gc.zgo.at` (GoatCounter), `https://athar.ahmed-khaled-hussain.workers.dev` (Athar) |
+| Connections | this site (so tools can read `llms.txt`), `https://ahmedelbedfy.goatcounter.com`, `https://athar.ahmed-khaled-hussain.workers.dev` (Athar) |
 
 Everything else is blocked, including inline scripts and inline `style=""` attributes, forms and `<base>` changes. The JSON-LD block in `<head>` is data, not a script, so the policy doesn't block it. `404.html` has its own, stricter policy. If you add a new script, font or image host, add it to the policy too.
 
