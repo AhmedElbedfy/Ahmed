@@ -8,10 +8,10 @@ A one-page résumé site: who I am, where I work, my certifications and the proj
 
 | Section | What it shows |
 | --- | --- |
-| Intro | Role, a short line about the work, the ISC2 CC badge, a "Contact me on LinkedIn" button, links to my website, GitHub and X, a "Save as PDF" button, and a small drawing of the network (Cairo head office, Maadi, KSA, branches) |
+| Intro | Role, a short line about the work, the ISC2 CC badge, a "Contact me on LinkedIn" button, links to my website, GitHub and X, a "Save as PDF" button, and a small drawing of the network (head office, other offices, branches) |
 | Key figures | 2 countries, 9 branches supported, 60% fewer weekly open IT issues |
 | Career | Network Security Engineer, freelance web work, technical writing and IT support |
-| Network Work | VPN failover in the firewall, HA firewall upgrade, WPA3 rollout and branch Wi-Fi segmentation (each linked to its case study on my main site), Maadi office migration, point-of-sale lockdown, FortiGate 30E replacement |
+| Network Work | VPN failover in the firewall, HA firewall upgrade, WPA3 rollout and branch Wi-Fi segmentation (each linked to its case study on my main site), new office network, payment system restrictions, branch firewall replacement |
 | Certifications | ISC2 CC, Google IT Support, Fortinet FCA (expired Dec 22, 2026) and FortiGate Operator, Udacity, CCNA in progress |
 | Education | Economics, Helwan University |
 | Skills | Firewalls, VPN and routing, security operations, wireless and systems, tools and labs, languages |

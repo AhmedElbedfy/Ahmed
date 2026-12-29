@@ -2,7 +2,7 @@
 
 > One-page résumé of Ahmed Khaled, a Network Security Engineer in Cairo, Egypt. It lists his career, certifications, skills, network projects and how to contact him.
 
-Ahmed secures a multi-branch retail network across Egypt and Saudi Arabia with FortiGate firewalls, IPsec and SSL VPN, SD-WAN, segmentation and WPA3 Enterprise Wi-Fi. He holds ISC2 Certified in Cybersecurity (CC) and is studying for the Cisco CCNA 200-301. The page is plain HTML with no login and no forms; contact is through LinkedIn.
+Ahmed secures a multi-branch retail network across two countries with FortiGate firewalls, IPsec and SSL VPN, SD-WAN, segmentation and WPA3 Enterprise Wi-Fi. He holds ISC2 Certified in Cybersecurity (CC) and is studying for the Cisco CCNA 200-301. The page is plain HTML with no login and no forms; contact is through LinkedIn.
 
 ## Résumé
 
